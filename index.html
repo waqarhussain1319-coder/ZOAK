@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOAK | Luxury Dining in Hyderabad Qasimabad</title>
+    
+    <!-- External CSS Libraries -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">ZOAK</a>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reserve">Reservations</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="hamburger" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-dish-in-a-professional-kitchen-40540-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <p class="subtitle">Fine Dining Experience</p>
+            <h1>ZOAK</h1>
+            <p class="location">HYDERABAD QASIMABAD</p>
+            <div class="hero-btns">
+                <a href="#reserve" class="btn btn-gold">Reserve Table</a>
+                <a href="#menu" class="btn">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container about-container">
+            <div class="about-img" data-aos="fade-right"></div>
+            <div class="about-text" data-aos="fade-left">
+                <div class="section-title">
+                    <h2>Our Story</h2>
+                    <div class="line"></div>
+                </div>
+                <p>Born in the heart of Qasimabad, ZOAK represents the pinnacle of culinary artistry and luxury. We blend traditional flavors with modern gastronomic techniques to create an unforgettable dining experience.</p>
+                <p>Our interior is meticulously designed with cinematic lighting and premium materials to ensure that every moment spent here feels like a scene from a high-end masterpiece.</p>
+                <a href="#" class="btn">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Preview Section -->
+    <section id="menu" class="section bg-darker">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Chef's Selection</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="container menu-grid">
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80" alt="Dish">
+                <div class="menu-info">
+                    <span class="menu-price">Rs. 2,450</span>
+                    <h3>Prime Rib Steak</h3>
+                    <p>Charcoal grilled Australian beef served with truffle butter.</p>
+                </div>
+            </div>
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80" alt="Dish">
+                <div class="menu-info">
+                    <span class="menu-price">Rs. 1,850</span>
+                    <h3>Saffron Risotto</h3>
+                    <p>Creamy Italian rice infused with premium Persian saffron.</p>
+                </div>
+            </div>
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80" alt="Dish">
+                <div class="menu-info">
+                    <span class="menu-price">Rs. 950</span>
+                    <h3>Gold Leaf Dessert</h3>
+                    <p>Dark chocolate fondant topped with edible 24k gold leaf.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="section-title" data-aos="fade-up">
+            <h2>The Ambiance</h2>
+            <div class="line"></div>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1550966841-3ee7adac1668?auto=format&fit=crop&q=80" alt="Interior"></div>
+            <div class="gallery-item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80" alt="Food"></div>
+            <div class="gallery-item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80" alt="Bar"></div>
+            <div class="gallery-item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80" alt="Lounge"></div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve" class="reserve-section">
+        <div class="reserve-box" data-aos="flip-up">
+            <div class="section-title">
+                <h2>Book A Table</h2>
+                <p>Join us for an exquisite evening</p>
+            </div>
+            <form id="reservationForm">
+                <div class="form-grid">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <input type="date" id="date" required>
+                    <select id="guests">
+                        <option value="1">1 Person</option>
+                        <option value="2">2 Persons</option>
+                        <option value="4">4 Persons</option>
+                        <option value="6">6+ Persons</option>
+                    </select>
+                </div>
+                <textarea rows="4" placeholder="Special Requirements"></textarea>
+                <button type="submit" class="btn btn-gold full-btn">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">ZOAK</a>
+                <p>Defining the standard of luxury dining in Sindh.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Main Qasimabad Road, Hyderabad</p>
+                <p>+92 22 1234567</p>
+                <p>info@zoak.pk</p>
+            </div>
+            <div class="footer-col">
+                <h4>Hours</h4>
+                <p>Mon-Sun: 12:00 PM - 12:00 AM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 ZOAK Restaurant. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- External JS Libraries -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="javascript.js"></script>
+</body>
+</html>
